@@ -1,0 +1,430 @@
+/* ═══════════════════════════════════════════════════
+   HastKalaHub — Premium Boutique CSS
+   ═══════════════════════════════════════════════════ */
+
+:root {
+  /* Color Palette */
+  --royal: #4b1625;        /* Deep Maroon */
+  --accent: #c5a059;       /* Antique Gold */
+  --bg-soft: #fdfaf7;      /* Cream Silk */
+  --text-main: #2d2d2d;
+  --text-muted: #6b6b6b;
+  --white: #ffffff;
+  
+  /* UI Variables */
+  --shadow-premium: 0 15px 45px rgba(75, 22, 37, 0.08);
+  --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  --radius-arch: 160px 160px 0 0;
+}
+
+.homepage {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ── HERO SECTION ── */
+.hero-premium {
+  padding: 120px 0 80px;
+  background-color: var(--bg-soft);
+  overflow: hidden;
+}
+
+.hero-flex {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.hero-text-content { flex: 1.2; }
+
+.hero-tag {
+  display: block;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.hero-display-title {
+  font-family: 'Playfair Display', serif; /* Ensure you import this in your HTML/Index.css */
+  font-size: 64px;
+  line-height: 1.1;
+  color: var(--royal);
+  margin-bottom: 25px;
+}
+
+.hero-description {
+  font-size: 18px;
+  color: var(--text-muted);
+  max-width: 520px;
+  margin-bottom: 40px;
+}
+
+.hero-btn-group {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-main {
+  background: var(--royal);
+  color: var(--white);
+  padding: 16px 36px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: var(--transition);
+}
+
+.btn-main:hover {
+  background: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(197, 160, 89, 0.3);
+}
+
+.btn-outline {
+  border: 1px solid var(--royal);
+  color: var(--royal);
+  padding: 16px 36px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: var(--transition);
+}
+
+.btn-outline:hover {
+  background: var(--royal);
+  color: var(--white);
+}
+
+.hero-visual {
+  flex: 0.8;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-img-frame {
+  position: relative;
+  border-radius: var(--radius-arch);
+  overflow: hidden;
+  box-shadow: var(--shadow-premium);
+}
+
+.hero-img-frame img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── TRUST BAR ── */
+.trust-bar-v2 {
+  padding: 50px 0;
+  background: var(--white);
+  border-bottom: 1px solid #eee;
+}
+
+.trust-grid-v2 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.trust-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: center;
+}
+
+.trust-icon-v2 { font-size: 30px; }
+
+.trust-text-v2 h4 {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  margin: 0;
+  color: var(--royal);
+}
+
+.trust-text-v2 p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 2px 0 0;
+}
+
+/* ── CATEGORIES ── */
+.section-padding { padding: 100px 0; }
+
+.section-header-centered {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header-centered h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: var(--royal);
+}
+
+.sub-title {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.categories-mosaic {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+
+.category-tile {
+  text-decoration: none;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.tile-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  border-radius: 50%;
+  transition: var(--transition);
+}
+
+.category-tile:hover .tile-icon {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.category-tile h3 {
+  font-size: 14px;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+/* ── PRODUCT CARDS ── */
+.bg-soft { background-color: var(--bg-soft); }
+
+.section-header-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.section-header-between h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: var(--royal);
+}
+
+.text-link {
+  color: var(--royal);
+  text-decoration: none;
+  font-weight: 700;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 4px;
+}
+
+.products-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.premium-product-card {
+  background: var(--white);
+  transition: var(--transition);
+}
+
+.premium-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-premium);
+}
+
+.image-container {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.premium-product-card:hover .image-container img {
+  transform: scale(1.08);
+}
+
+.badge-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: var(--white);
+  padding: 5px 12px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.product-details {
+  padding: 25px;
+  text-align: center;
+}
+
+.product-details h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.price-row {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.price-tag {
+  font-weight: 700;
+  color: var(--royal);
+  font-size: 18px;
+}
+
+.rating-tag {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.add-to-cart-minimal {
+  width: 100%;
+  background: none;
+  border: 1px solid #ddd;
+  padding: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.add-to-cart-minimal:hover {
+  background: var(--royal);
+  color: var(--white);
+  border-color: var(--royal);
+}
+
+/* ── NEWSLETTER ── */
+.newsletter-premium {
+  padding: 100px 0;
+  background: var(--royal);
+  color: var(--white);
+  text-align: center;
+}
+
+.newsletter-box h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.newsletter-box p {
+  opacity: 0.8;
+  margin-bottom: 40px;
+}
+
+.newsletter-form-v2 {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 10px;
+}
+
+.newsletter-form-v2 input {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.newsletter-form-v2 button {
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  padding: 0 30px;
+  font-weight: 700;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.newsletter-form-v2 button:hover {
+  background: #b08e4d;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 992px) {
+  .hero-flex { flex-direction: column; text-align: center; }
+  .hero-description { margin: 0 auto 40px; }
+  .hero-btn-group { justify-content: center; }
+  .hero-visual { justify-content: center; }
+  .hero-display-title { font-size: 48px; }
+  .products-layout { grid-template-columns: repeat(2, 1fr); }
+  .trust-grid-v2 { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+  .categories-mosaic { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .products-layout { grid-template-columns: 1fr; }
+  .newsletter-form-v2 { flex-direction: column; }
+  .hero-display-title { font-size: 36px; }
+}/* Ensure the frame has a height and position */
+.hero-img-frame {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  height: 600px; /* Give it a fixed height or aspect-ratio */
+  aspect-ratio: 4 / 5; 
+  background: #f0f0f0; /* Temporary background to see the box */
+  border-radius: 250px 250px 0 0; /* Creates that arch shape */
+  overflow: hidden;
+  margin-left: auto;
+}
+
+/* Force the image to cover the entire arch */
+.hero-img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* This is the most important line */
+  display: block;
+}
+
+/* Make sure the floating card doesn't get hidden */
+.hero-floating-card {
+  position: absolute;
+  bottom: 40px;
+  left: -20px;
+  z-index: 10;
+  background: white;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}

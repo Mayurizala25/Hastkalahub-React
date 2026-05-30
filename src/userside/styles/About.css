@@ -1,0 +1,174 @@
+/* ═══════════════════════════════════════════════════
+   About.css — HastKalaHub (Premium Heritage Theme)
+   ═══════════════════════════════════════════════════ */
+
+:root {
+  --primary-maroon: #7b1e3b;  /* Heritage Maroon */
+  --primary-teal:   #367D8A;  /* Professional Teal (From image) */
+  --accent-gold:    #7b1e3b;  /* replaced yellow with maroon */
+  --soft-lavender:  #F5F3FF;  /* Modern Background (Your Favorite) */
+  --surface:        #ffffff;
+  --text-dark:      #101828;
+  --text-muted:     #667085;
+  --border-light:   #E9E4FF;
+  --radius-lg:      20px;
+  --radius-md:      12px;
+  --shadow-premium: 0 10px 30px rgba(123, 30, 59, 0.08);
+}
+
+.about-page { 
+  font-family: 'Inter', system-ui, sans-serif; 
+  background: var(--soft-lavender); 
+  color: var(--text-dark);
+}
+
+/* --- Hero Section --- */
+.about-hero {
+  background: linear-gradient(rgba(123, 30, 59, 0.85), rgba(54, 125, 138, 0.85)),
+              url("https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?auto=format&fit=crop&q=80") center/cover no-repeat;
+  color: #fff; 
+  padding: 100px 24px; 
+  text-align: center;
+  clip-path: ellipse(150% 100% at 50% 0%); /* Modern Curve */
+}
+
+.about-badge {
+  display: inline-block;
+  background: var(--accent-gold);
+  color: var(--primary-maroon);
+  padding: 6px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-hero h1 { 
+  font-size: clamp(32px, 5vw, 48px); 
+  font-weight: 800; 
+  margin-bottom: 20px; 
+  line-height: 1.2;
+}
+
+.about-hero p { 
+  font-size: 18px; 
+  max-width: 700px; 
+  margin: 0 auto 30px; 
+  opacity: 0.9; 
+  line-height: 1.8;
+}
+
+/* --- Story Section --- */
+.about-story { padding: 80px 24px; background: #fff; }
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--primary-maroon);
+  margin-bottom: 40px;
+}
+.section-title::after {
+  content: ""; display: block; width: 60px; height: 4px; 
+  background: var(--primary-teal); margin: 15px auto; border-radius: 2px;
+}
+
+.story-content {
+  max-width: 800px; margin: 0 auto;
+  font-size: 17px; line-height: 1.8; color: var(--text-muted);
+  text-align: center;
+}
+
+/* --- Mission & Vision Grid --- */
+.about-mv { padding: 80px 24px; }
+.mv-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+  gap: 30px; 
+  max-width: 1100px; margin: 0 auto; 
+}
+
+.mv-card {
+  background: var(--surface);
+  padding: 40px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-premium);
+  transition: all 0.3s ease;
+}
+
+.mv-card:hover { transform: translateY(-10px); }
+.mv-card--accent { background: var(--primary-maroon); color: #fff; }
+
+.icon-box {
+  font-size: 40px; margin-bottom: 20px; display: block;
+}
+
+.mv-card h2 { font-size: 24px; margin-bottom: 15px; color: var(--primary-maroon); }
+.mv-card--accent h2 { color: var(--accent-gold); }
+
+/* --- Craft Tags (NEW) --- */
+.about-crafts { padding: 60px 24px; text-align: center; }
+.craft-tags {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 12px; max-width: 900px; margin: 0 auto;
+}
+.craft-tags span {
+  background: #fff;
+  border: 1px solid var(--primary-teal);
+  color: var(--primary-teal);
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.craft-tags span:hover {
+  background: var(--primary-teal);
+  color: #fff;
+}
+
+/* --- Features Section --- */
+.about-features { padding: 80px 24px; background: #fff; }
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px; max-width: 1100px; margin: 0 auto;
+}
+
+.feature-card {
+  text-align: center; padding: 30px;
+  border-radius: var(--radius-md);
+  background: var(--soft-lavender);
+  transition: 0.3s;
+}
+.feature-card i { 
+  font-size: 30px; color: var(--primary-teal); margin-bottom: 15px; 
+}
+.feature-card h3 { font-size: 18px; margin-bottom: 10px; color: var(--text-dark); }
+.feature-card p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+
+/* --- CTA Section --- */
+.about-cta {
+  background: linear-gradient(135deg, var(--primary-maroon), #5a1429);
+  padding: 80px 24px; text-align: center; color: #fff;
+}
+.about-cta h2 { font-size: 36px; margin-bottom: 20px; }
+.cta-buttons { display: flex; justify-content: center; gap: 15px; margin-top: 30px; }
+
+.btn {
+  padding: 14px 30px; border-radius: 50px; font-weight: 700;
+  text-decoration: none; transition: 0.3s; display: inline-block;
+}
+.btn-primary-brown { background: var(--accent-gold); color: var(--primary-maroon); }
+.btn-primary-brown:hover { background: #5a141e; transform: scale(1.05); }
+.btn-outline-brown { border: 2px solid #fff; color: #fff; }
+.btn-light { background: #fff; color: var(--primary-maroon); }
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .about-hero { padding: 60px 20px; }
+  .mv-grid { grid-template-columns: 1fr; }
+  .cta-buttons { flex-direction: column; }
+}

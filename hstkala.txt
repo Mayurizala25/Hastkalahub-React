@@ -1,0 +1,154 @@
+PROJECT NAME: HastKalaHub
+
+TYPE:
+Handmade Gujarati Products Marketplace
+
+TECH STACK
+Frontend: React
+Backend: Node.js + Express
+Database: MongoDB
+
+ROLES
+1. User
+2. Artist
+3. Admin
+
+------------------------------------------------
+
+USER FEATURES
+
+User Register
+User Login
+Browse Products
+Search Products
+View Product Details
+Add to Cart
+Checkout
+Cash on Delivery
+Card Payment (Future)
+Order History
+Language Switch (English / Gujarati)
+
+------------------------------------------------
+
+ARTIST FEATURES
+
+Artist Register
+Artist Login
+Artist Dashboard
+
+Artist can:
+- Upload Product
+- Edit Product
+- Delete Product
+- View Orders
+- Track Earnings
+
+IMPORTANT:
+Artist account requires ADMIN APPROVAL.
+
+------------------------------------------------
+
+ADMIN FEATURES
+
+Admin Login
+Admin Dashboard
+
+Admin can:
+
+Approve Artist
+Manage Users
+Manage Products
+Manage Orders
+Manage Categories
+View Reports
+
+------------------------------------------------
+
+PRODUCT DATA
+
+Product Name
+Description
+Price
+Category
+Images
+Artist Name
+Stock
+
+------------------------------------------------
+
+DATABASE COLLECTIONS
+
+Users
+Artists
+Products
+Orders
+Categories
+
+------------------------------------------------
+
+PAYMENT METHODS
+
+Cash on Delivery
+Card Payment (Future)
+
+------------------------------------------------
+
+LANGUAGE
+
+English
+Gujarati
+
+
+
+https://www.figma.com/make/WeJGUDh6JQraAsq4J7zqBx/Cultural-E-commerce-Marketplace-UI?p=f&t=iaTuMeiogJI8GOH2-0&fullscreen=1
+
+https://www.figma.com/make/WeJGUDh6JQraAsq4J7zqBx/Cultural-E-commerce-Marketplace-UI?t=En0vrV6X3S6zGSw7-0
+
+📌 Suggested Complete Admin Pages List
+
+Dashboard / Home
+
+Manage Users
+
+Manage Products
+
+Add / Edit Product (could be modal inside Manage Products)
+
+Manage Orders
+
+View Order Details (modal or page)
+
+Manage Artists
+
+Add / Edit Artist (could be modal inside Manage Artists)
+
+Admin Settings
+
+Admin Login
+
+Logout
+
+(Optional) Reports / Analytics
+
+(Optional) Notifications / Messages
+
+src
+ └─ artist
+     ├─ components
+     │   └─ ArtistLayout.jsx
+     │
+     ├─ pages
+     │   ├─ ArtistDashboard.jsx
+     │   ├─ ArtistProducts.jsx
+     │   ├─ AddProduct.jsx
+     │   ├─ EditProduct.jsx
+     │   ├─ ArtistOrders.jsx
+     │   └─ ArtistProfile.jsx
+     │
+     └─ style
+         ├─ artistLayout.css
+         ├─ artistDashboard.css
+         ├─ artistProducts.css
+         ├─ artistOrders.css
+         └─ artistProfile.css

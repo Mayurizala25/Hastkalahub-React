@@ -1,0 +1,250 @@
+:root {
+  --hk-primary: #367D8A;
+  --hk-secondary: #2C6672;
+  --hk-bg: #F4F8F9;
+  --hk-success: #22c55e;
+  --hk-error: #ef4444;
+  --hk-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  --hk-ease: 0.3s ease;
+}
+
+.otp-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(35% 38% at 10% 8%, rgba(54, 125, 138, 0.25) 0%, transparent 64%),
+    radial-gradient(35% 40% at 90% 90%, rgba(44, 102, 114, 0.18) 0%, transparent 62%),
+    var(--hk-bg);
+}
+
+.otp-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.26;
+  pointer-events: none;
+}
+
+.otp-blob-1 {
+  width: 280px;
+  height: 280px;
+  background: #7eb0ba;
+  top: -70px;
+  left: -70px;
+}
+
+.otp-blob-2 {
+  width: 260px;
+  height: 260px;
+  background: #5b8d98;
+  right: -70px;
+  bottom: -70px;
+}
+
+.otp-card {
+  position: relative;
+  z-index: 2;
+  width: min(460px, 100%);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(54, 125, 138, 0.2);
+  box-shadow: var(--hk-shadow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 30px;
+}
+
+.otp-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.otp-brand-name {
+  margin: 0;
+  color: var(--hk-secondary);
+  font-weight: 700;
+}
+
+.otp-brand-sub {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #55757d;
+}
+
+.otp-heading {
+  margin: 0;
+  text-align: center;
+  color: var(--hk-secondary);
+  font-size: 1.7rem;
+}
+
+.otp-subheading {
+  text-align: center;
+  color: #4f7078;
+  margin: 8px 0 18px;
+}
+
+.otp-subheading strong {
+  color: var(--hk-primary);
+}
+
+.otp-msg {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 11px 12px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+}
+
+.otp-msg--error {
+  color: #b91c1c;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.otp-msg--success {
+  color: #166534;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.otp-form {
+  display: grid;
+  gap: 14px;
+}
+
+.otp-field {
+  display: grid;
+  gap: 8px;
+}
+
+.otp-label {
+  font-size: 0.85rem;
+  color: #44666e;
+  font-weight: 600;
+}
+
+.otp-req {
+  color: var(--hk-error);
+}
+
+.otp-input {
+  height: 45px;
+  border-radius: 8px;
+  border: 1px solid #d7e2e6;
+  background: rgba(255, 255, 255, 0.9);
+  color: #16414a;
+  font-size: 1.3rem;
+  font-weight: 700;
+  transition: border-color var(--hk-ease), box-shadow var(--hk-ease), transform var(--hk-ease);
+}
+
+.otp-input:focus {
+  outline: none;
+  border-color: var(--hk-primary);
+  box-shadow: 0 0 0 3px rgba(54, 125, 138, 0.15);
+  transform: translateY(-1px);
+}
+
+.otp-input:disabled {
+  opacity: 0.6;
+}
+
+.otp-hint {
+  font-size: 0.78rem;
+  color: #607f86;
+  text-align: right;
+}
+
+.otp-btn {
+  height: 45px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform var(--hk-ease), background var(--hk-ease), opacity var(--hk-ease);
+}
+
+.otp-btn--verify {
+  background: linear-gradient(135deg, var(--hk-primary), var(--hk-secondary));
+  box-shadow: 0 8px 18px rgba(44, 102, 114, 0.25);
+}
+
+.otp-btn--verify:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--hk-secondary), #245a66);
+  transform: translateY(-2px);
+}
+
+.otp-btn--verify:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.otp-footer {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #dce8eb;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.otp-footer-text {
+  margin: 0;
+  color: #4d6f76;
+}
+
+.otp-resend-timer {
+  color: var(--hk-secondary);
+  font-weight: 600;
+}
+
+.otp-resend-btn {
+  background: none;
+  border: 0;
+  color: var(--hk-primary);
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.otp-resend-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.otp-info {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.otp-info-text {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #66858c;
+}
+
+@media (max-width: 640px) {
+  .otp-page {
+    padding: 14px;
+  }
+
+  .otp-card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .otp-heading {
+    font-size: 1.45rem;
+  }
+}

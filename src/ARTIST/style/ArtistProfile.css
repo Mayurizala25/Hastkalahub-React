@@ -1,0 +1,405 @@
+/* ═══════════════════════════════════════════════════
+   ArtistProfile.css — HastKalaHub
+═══════════════════════════════════════════════════ */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+/* ── Wrapper ── */
+.ap-wrapper {
+  font-family: "DM Sans", sans-serif;
+}
+
+/* ── Page header ── */
+.ap-page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.ap-eyebrow {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #c8763a;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.ap-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+  margin: 0 0 4px;
+  line-height: 1.2;
+}
+
+.ap-subtitle {
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+}
+
+/* ── Header actions ── */
+.ap-header-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ── Save success message ── */
+.ap-save-msg {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(58,125,68,0.08);
+  border: 1px solid rgba(58,125,68,0.28);
+  border-radius: 9px;
+  padding: 11px 16px;
+  color: #2e7d32;
+  font-size: 13.5px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  animation: apFadeIn 0.25s ease both;
+}
+
+@keyframes apFadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Two-column grid ── */
+.ap-grid {
+  display: grid;
+  grid-template-columns: 288px 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+/* ── Left / Right columns ── */
+.ap-left,
+.ap-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Card ── */
+.ap-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: box-shadow 0.2s ease;
+}
+.ap-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.1); }
+
+.ap-card-header {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #f8f9fb;
+}
+
+.ap-card-body {
+  padding: 20px;
+}
+
+.ap-card-body--center {
+  text-align: center;
+}
+
+/* ── Avatar ── */
+.ap-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #c8763a, #e8923f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 auto 14px;
+  border: 3px solid #e0e0e0;
+  letter-spacing: 0;
+  box-shadow: 0 4px 14px rgba(200,118,58,0.25);
+}
+
+.ap-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+}
+
+.ap-location {
+  font-size: 13px;
+  color: #666666;
+  margin: 0 0 10px;
+}
+
+/* ── Verified badge ── */
+.ap-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(58,125,68,0.1);
+  border-radius: 100px;
+  padding: 5px 12px;
+  color: #2e7d32;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* ── Stats row ── */
+.ap-stats {
+  display: flex;
+  justify-content: space-around;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.ap-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.ap-stat-val {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.ap-stat-lbl {
+  font-size: 11px;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ── Craft tags ── */
+.ap-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.ap-tag {
+  background: rgba(200,118,58,0.1);
+  color: #c8763a;
+  border: 1px solid rgba(200,118,58,0.2);
+  border-radius: 8px;
+  padding: 4px 11px;
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.ap-empty {
+  font-size: 13px;
+  color: #bfbfbf;
+  font-style: italic;
+  margin-bottom: 12px;
+}
+
+/* ── Meta rows ── */
+.ap-meta-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 12px;
+  margin-top: 4px;
+}
+
+.ap-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(224,224,224,0.5);
+  font-size: 13px;
+}
+.ap-meta-row:last-child { border-bottom: none; }
+.ap-meta-row span:first-child { color: #666666; }
+.ap-meta-row span:last-child  { font-weight: 500; color: #1a1a1a; }
+
+.ap-link {
+  color: #c8763a;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 12.5px;
+  transition: opacity 0.15s;
+}
+.ap-link:hover { opacity: 0.72; text-decoration: underline; }
+
+/* ── Email badge ── */
+.ap-email-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8f9fb;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 12.5px;
+  color: #666666;
+  word-break: break-all;
+}
+
+/* ── Form grid ── */
+.ap-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* ── Field ── */
+.ap-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ap-field--full {
+  grid-column: 1 / -1;
+}
+
+/* ── Label ── */
+.ap-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #444444;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ── Input / select / textarea ── */
+.ap-input {
+  padding: 10px 13px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #ffffff;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+.ap-input:focus {
+  border-color: #c8763a;
+  box-shadow: 0 0 0 3px rgba(200,118,58,0.12);
+}
+
+.ap-input--readonly {
+  background: #f8f9fb;
+  color: #444444;
+  cursor: default;
+  border-color: transparent;
+}
+.ap-input--readonly:focus {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.ap-textarea {
+  resize: vertical;
+  min-height: 88px;
+  line-height: 1.55;
+}
+
+.ap-select {
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c8763a' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 34px;
+}
+.ap-select.ap-input--readonly {
+  background-image: none;
+  padding-right: 13px;
+}
+
+/* ── Buttons ── */
+.ap-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: 9px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  white-space: nowrap;
+}
+
+.ap-btn--primary {
+  background: linear-gradient(135deg, #c8763a, #e8923f);
+  color: #ffffff;
+  box-shadow: 0 3px 12px rgba(200,118,58,0.25);
+}
+.ap-btn--primary:hover {
+  background: linear-gradient(135deg, #b5672e, #d4832e);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 18px rgba(200,118,58,0.32);
+}
+
+.ap-btn--outline {
+  background: transparent;
+  color: #444444;
+  border: 1.5px solid #e0e0e0;
+}
+.ap-btn--outline:hover {
+  border-color: #c8763a;
+  color: #c8763a;
+  background: rgba(200,118,58,0.06);
+}
+
+/* ── Bottom save bar ── */
+.ap-bottom-bar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 0 4px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .ap-grid { grid-template-columns: 1fr; }
+  .ap-left  { flex-direction: row; flex-wrap: wrap; }
+  .ap-left > * { flex: 1; min-width: 240px; }
+}
+
+@media (max-width: 600px) {
+  .ap-form-grid { grid-template-columns: 1fr; }
+  .ap-title { font-size: 22px; }
+  .ap-left  { flex-direction: column; }
+  .ap-page-header { align-items: flex-start; }
+}

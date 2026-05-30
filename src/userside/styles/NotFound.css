@@ -1,0 +1,28 @@
+/* ═══════════════════════════════════════════════════
+   NotFound.css — HastKalaHub 404
+   ═══════════════════════════════════════════════════ */
+
+.notfound {
+  min-height: 80vh; display: flex; align-items: center; justify-content: center;
+  padding: 40px 20px; background: var(--bg);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+.nf-inner { text-align: center; max-width: 440px; }
+.nf-emoji { font-size: 60px; display: block; margin-bottom: 12px; animation: nfBob 3s ease-in-out infinite; }
+@keyframes nfBob { 0%,100%{transform:translateY(0) rotate(-5deg)} 50%{transform:translateY(-14px) rotate(5deg)} }
+.nf-inner h1 {
+  font-size: 108px; font-weight: 800; line-height: 1;
+  color: var(--primary); opacity: 0.15; letter-spacing: -4px; margin: 0 0 8px;
+}
+.nf-inner h2 { font-size: 26px; font-weight: 800; color: var(--primary); margin: 0 0 12px; }
+.nf-inner p  { color: var(--muted); font-size: 16px; margin: 0 0 32px; line-height: 1.6; }
+.nf-btn {
+  display: inline-block; padding: 13px 30px; border-radius: 30px;
+  background: var(--accent); color: var(--primary);
+  font-weight: 700; font-size: 15px; text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.nf-btn:hover { transform: translateY(-2px) scale(1.04); box-shadow: 0 6px 20px rgba(0,0,0,0.15); background: #5a141e; }
+body.dark .notfound { background: #121212; }
+body.dark .nf-inner h2 { color: #b56565; }
+body.dark .nf-inner h1 { color: #b56565; }

@@ -1,0 +1,388 @@
+/* ═══════════════════════════════════════════════
+   ArtistLogin.css — HastKalaHub Artist Portal
+═══════════════════════════════════════════════ */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+/* ── Page ── */
+.al-page {
+  min-height: 100vh;
+  background: #f8f9fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  position: relative;
+  overflow: hidden;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* ── Background blobs ── */
+.al-blob {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.al-blob-1 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(200,118,58,0.08) 0%, transparent 70%);
+  top: -170px; right: -170px;
+}
+.al-blob-2 {
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(200,118,58,0.05) 0%, transparent 70%);
+  bottom: -130px; left: -130px;
+}
+
+/* ── Card ── */
+.al-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px 36px 32px;
+  width: 100%;
+  max-width: 440px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+  position: relative;
+  z-index: 1;
+  animation: alSlideUp 0.3s ease both;
+}
+
+/* Login card is narrower since it's one form */
+.al-card--login {
+  max-width: 420px;
+}
+
+@keyframes alSlideUp {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Brand ── */
+.al-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 24px;
+}
+
+.al-brand-name {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.al-brand-sub {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #c8763a;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin: 3px 0 0;
+}
+
+/* ── Page heading ── */
+.al-heading {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+  margin: 0 0 4px;
+  line-height: 1.2;
+}
+
+.al-subheading {
+  font-size: 13.5px;
+  color: #666666;
+  margin: 0 0 20px;
+}
+
+/* ── Messages ── */
+.al-msg {
+  padding: 11px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.45;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.al-msg--error {
+  background: rgba(200,75,75,0.07);
+  border: 1px solid rgba(200,75,75,0.28);
+  color: #c84b4b;
+}
+
+.al-msg--success {
+  background: rgba(58,125,68,0.07);
+  border: 1px solid rgba(58,125,68,0.28);
+  color: #2e7d32;
+}
+
+/* ── Form ── */
+.al-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Field ── */
+.al-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ── Label row (label + forgot together) ── */
+.al-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ── Label ── */
+.al-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #444444;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.al-req { color: #c8763a; }
+
+/* ── Input ── */
+.al-input {
+  padding: 11px 14px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 9px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #ffffff;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.18s, box-shadow 0.18s, background 0.18s;
+}
+
+.al-input::placeholder { color: #bfbfbf; }
+
+.al-input:focus {
+  border-color: #c8763a;
+  box-shadow: 0 0 0 3px rgba(200,118,58,0.12);
+  background: #ffffff;
+}
+
+.al-input--error {
+  border-color: #c84b4b !important;
+  box-shadow: 0 0 0 3px rgba(200,75,75,0.1) !important;
+  background: #fff9f9;
+}
+
+.al-input--ok {
+  border-color: #3a7d44;
+  box-shadow: 0 0 0 3px rgba(58,125,68,0.09);
+}
+
+/* ── Field inline error ── */
+.al-field-err {
+  font-size: 12px;
+  color: #c84b4b;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 1px;
+  font-weight: 500;
+}
+
+/* ── Password wrap + eye toggle ── */
+.al-pass-wrap {
+  position: relative;
+}
+
+.al-pass-wrap .al-input {
+  padding-right: 44px;
+}
+
+.al-eye {
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  padding: 3px;
+  opacity: 0.5;
+  transition: opacity 0.15s;
+  line-height: 1;
+}
+.al-eye:hover { opacity: 1; }
+
+/* ── Forgot password ── */
+.al-forgot {
+  font-size: 12.5px;
+  color: #c8763a;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
+.al-forgot:hover {
+  opacity: 0.72;
+  text-decoration: underline;
+}
+
+/* ── Submit button ── */
+.al-submit {
+  width: 100%;
+  padding: 13px 20px;
+  background: linear-gradient(135deg, #c8763a, #e8923f);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.01em;
+  box-shadow: 0 4px 18px rgba(200,118,58,0.38);
+  transition: all 0.22s ease;
+  margin-top: 4px;
+}
+
+.al-submit:hover:not(:disabled) {
+  background: linear-gradient(135deg, #b5672e, #d4832e);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 24px rgba(200,118,58,0.46);
+}
+
+.al-submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.al-submit:disabled {
+  opacity: 0.68;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ── Divider ── */
+.al-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0 14px;
+  color: #bfbfbf;
+  font-size: 12.5px;
+}
+
+.al-divider::before,
+.al-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #e0e0e0;
+}
+
+/* ── Register CTA button (outlined) ── */
+.al-register-btn {
+  display: block;
+  width: 100%;
+  padding: 12px 20px;
+  background: transparent;
+  color: #c8763a;
+  border: 1.5px solid #c8763a;
+  border-radius: 10px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.al-register-btn:hover {
+  background: rgba(200,118,58,0.08);
+  border-color: #b5672e;
+  color: #b5672e;
+  transform: translateY(-1px);
+}
+
+/* ── Footer links ── */
+.al-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.al-footer-dot { color: #e0e0e0; }
+
+.al-footer-link {
+  font-size: 12.5px;
+  color: #999999;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.al-footer-link:hover { color: #c8763a; }
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .al-card { padding: 30px 20px 24px; border-radius: 16px; }
+  .al-heading { font-size: 20px; }
+}
+
+/* ── Error action link (inside error box) ── */
+.al-msg--error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.al-error-action {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 700;
+  color: #c84b4b;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+.al-error-action:hover { opacity: 0.7; }
+
+/* ── Quick links row ── */
+.al-quick-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+.al-quick-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  color: #666666;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.15s;
+}
+.al-quick-link:hover { color: #c8763a; }
+.al-quick-sep { color: #d0d0d0; font-size: 13px; }

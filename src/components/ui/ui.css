@@ -1,0 +1,133 @@
+:root {
+  --ui-font: "Segoe UI", system-ui, sans-serif;
+  --ui-radius: 18px;
+  --ui-radius-sm: 12px;
+  --ui-gap: 16px;
+  --ui-primary: #6b0f1a;
+  --ui-primary-hover: #4f0b13;
+  --ui-secondary: #fff;
+  --ui-border: #e6d8ca;
+  --ui-shadow: 0 18px 50px rgba(107, 15, 26, 0.08);
+}
+
+.ui-card {
+  background: #fff;
+  border: 1px solid var(--ui-border);
+  border-radius: var(--ui-radius);
+  box-shadow: var(--ui-shadow);
+}
+
+.ui-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ui-field__label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #6b0f1a;
+}
+
+.ui-field input,
+.ui-field select,
+.ui-field textarea,
+.ui-input {
+  width: 100%;
+  border: 1.5px solid var(--ui-border);
+  border-radius: 999px;
+  padding: 13px 16px;
+  font-size: 14px;
+  font-family: var(--ui-font);
+  color: #3f2c22;
+  background: #fff;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+  box-sizing: border-box;
+}
+
+.ui-field textarea {
+  border-radius: var(--ui-radius-sm);
+  min-height: 112px;
+  resize: vertical;
+}
+
+.ui-field input:focus,
+.ui-field select:focus,
+.ui-field textarea:focus,
+.ui-input:focus {
+  outline: none;
+  border-color: var(--ui-primary);
+  box-shadow: 0 0 0 4px rgba(107, 15, 26, 0.1);
+}
+
+.ui-field input:hover,
+.ui-field select:hover,
+.ui-field textarea:hover,
+.ui-input:hover {
+  border-color: #cdb39c;
+}
+
+.ui-field__error {
+  color: #c0392b;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.ui-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ui-actions--start { justify-content: flex-start; }
+.ui-actions--center { justify-content: center; }
+.ui-actions--end { justify-content: flex-end; }
+
+.ui-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: var(--ui-font);
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+}
+
+.ui-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ui-btn--primary {
+  background: var(--ui-primary);
+  color: #fff;
+  box-shadow: 0 10px 18px rgba(107, 15, 26, 0.16);
+}
+
+.ui-btn--primary:hover {
+  background: var(--ui-primary-hover);
+}
+
+.ui-btn--secondary {
+  background: #fff;
+  color: var(--ui-primary);
+  border: 1px solid var(--ui-border);
+}
+
+.ui-btn--secondary:hover {
+  border-color: var(--ui-primary);
+  background: #fff7f7;
+}
+
+.ui-btn--ghost {
+  background: transparent;
+  color: var(--ui-primary);
+}
+
+.ui-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}

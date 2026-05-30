@@ -1,0 +1,243 @@
+/* ═══════════════════════════════════════════════════
+   ArtistEarnings.css — HastKalaHub
+═══════════════════════════════════════════════════ */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+/* ── Summary grid ── */
+.ae-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+/* ── Summary card ── */
+.ae-summary-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px 20px 16px;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.ae-summary-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+.ae-summary-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+}
+.ae-card-green::before  { background: linear-gradient(90deg, #3a7d44, #5aaa64); }
+.ae-card-orange::before { background: linear-gradient(90deg, #c8763a, #e8923f); }
+.ae-card-teal::before   { background: linear-gradient(90deg, #2d9596, #4bbfc0); }
+.ae-card-purple::before { background: linear-gradient(90deg, #7a5fad, #a084d4); }
+
+.ae-card-icon {
+  font-size: 22px;
+  width: 42px; height: 42px;
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 12px;
+}
+.ae-card-green  .ae-card-icon { background: rgba(58,125,68,0.1);  }
+.ae-card-orange .ae-card-icon { background: rgba(200,118,58,0.1); }
+.ae-card-teal   .ae-card-icon { background: rgba(45,149,150,0.1); }
+.ae-card-purple .ae-card-icon { background: rgba(122,95,173,0.1); }
+
+.ae-card-label {
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-light);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.ae-card-value {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.ae-card-sub {
+  font-size: 12px;
+  color: var(--ink-light);
+}
+
+/* ── Chart panel ── */
+.ae-chart-panel { margin-bottom: 0; }
+.ae-chart-panel .panel-body { padding: 14px 20px 20px; }
+
+/* ── Chart legend ── */
+.ae-chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  color: var(--ink-mid);
+}
+.ae-legend-dot {
+  display: inline-block;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+/* ── Custom tooltip ── */
+.ae-tooltip {
+  background: #1a1a1a;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+.ae-tooltip-label {
+  color: rgba(255,255,255,0.6);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+.ae-tooltip p {
+  color: #fff;
+  font-weight: 600;
+  margin: 2px 0;
+}
+
+/* ── Bank card ── */
+.ae-bank-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+.ae-bank-icon { font-size: 22px; flex-shrink: 0; }
+.ae-bank-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.ae-bank-num {
+  font-size: 12px;
+  color: var(--ink-light);
+  font-family: monospace;
+  letter-spacing: 0.04em;
+  margin-top: 2px;
+}
+
+/* ── Payout rows ── */
+.ae-payout-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+.ae-payout-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(224,224,224,0.5);
+  font-size: 13px;
+}
+.ae-payout-row:last-child { border-bottom: none; }
+.ae-payout-row span:first-child { color: var(--ink-light); }
+.ae-payout-row span:last-child  { font-weight: 500; color: var(--ink); }
+.ae-highlight {
+  font-family: var(--font-display) !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #c8763a !important;
+}
+
+/* ── Request payout button ── */
+.ae-request-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px 20px;
+  background: linear-gradient(135deg, #c8763a, #e8923f);
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(200,118,58,0.35);
+  transition: all 0.2s ease;
+}
+.ae-request-btn:hover {
+  background: linear-gradient(135deg, #b5672e, #d4832e);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 18px rgba(200,118,58,0.42);
+}
+
+/* ── Transaction tabs ── */
+.ae-tx-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--surface-2);
+  padding: 3px;
+  border-radius: 8px;
+}
+.ae-tx-tab {
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: none;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-light);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.ae-tx-tab:hover { color: var(--ink); }
+.ae-tx-tab.active {
+  background: #fff;
+  color: var(--accent);
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* ── Table cells ── */
+.ae-txn-id   { font-weight: 600; color: var(--accent); font-size: 13px; }
+.ae-txn-date { font-size: 13px; color: var(--ink-light); }
+.ae-txn-amount { font-weight: 700; color: var(--ink); }
+.ae-negative   { color: #c84b4b !important; }
+
+/* ── Type chips ── */
+.ae-type-chip {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.ae-type-sale    { background: rgba(58,125,68,0.1);  color: #2e7d32; }
+.ae-type-payout  { background: rgba(45,149,150,0.1); color: #2d9596; }
+.ae-type-refund  { background: rgba(200,75,75,0.1);  color: #c84b4b; }
+
+/* ── Responsive ── */
+@media (max-width: 960px) {
+  .ae-summary-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 540px) {
+  .ae-summary-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .ae-card-value   { font-size: 22px; }
+  .ae-tx-tabs      { display: none; }
+}

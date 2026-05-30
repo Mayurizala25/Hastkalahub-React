@@ -1,0 +1,201 @@
+/* ═══════════════════════════════════════════════════
+   ArtistSettings.css — HastKalaHub
+═══════════════════════════════════════════════════ */
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+/* ─────────────────────────────────────────
+   LAYOUT — two-column grid
+───────────────────────────────────────── */
+.as-layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ─────────────────────────────────────────
+   LEFT — tab sidebar
+───────────────────────────────────────── */
+.as-sidebar {
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.as-tab-list {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.as-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 400;
+  color: var(--ink-mid);
+  background: transparent;
+  text-align: left;
+  transition: all 0.18s ease;
+}
+
+.as-tab-btn:hover {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+
+.as-tab-btn.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ─────────────────────────────────────────
+   RIGHT — tab content panels
+───────────────────────────────────────── */
+.as-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ─────────────────────────────────────────
+   SAVE ROW — right-aligned button row
+───────────────────────────────────────── */
+.as-save-row {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ─────────────────────────────────────────
+   BANK ACCOUNT CARD
+───────────────────────────────────────── */
+.as-bank-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.as-bank-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+
+.as-bank-number {
+  font-size: 12px;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  font-family: monospace;
+}
+
+/* ─────────────────────────────────────────
+   DANGER ZONE PANEL
+───────────────────────────────────────── */
+.as-danger-panel {
+  border: 1px solid rgba(200, 75, 75, 0.25) !important;
+}
+
+.as-danger-title {
+  color: #c84b4b !important;
+}
+
+.as-danger-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.as-danger-info { flex: 1; min-width: 200px; }
+
+.as-danger-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+
+.as-danger-desc {
+  font-size: 12px;
+  color: var(--ink-light);
+}
+
+.as-btn-delete {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  background: rgba(200, 75, 75, 0.1);
+  color: #c84b4b;
+  border: 1px solid rgba(200, 75, 75, 0.28);
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  white-space: nowrap;
+}
+
+.as-btn-delete:hover {
+  background: rgba(200, 75, 75, 0.18);
+  border-color: rgba(200, 75, 75, 0.5);
+  transform: translateY(-1px);
+}
+
+/* ─────────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────────── */
+@media (max-width: 768px) {
+  .as-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .as-sidebar {
+    margin-bottom: 0;
+  }
+
+  .as-tab-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .as-tab-btn {
+    flex: 0 0 auto;
+    width: auto;
+    padding: 8px 14px;
+    font-size: 13px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .as-tab-btn.active {
+    border-color: var(--accent);
+  }
+}
+
+@media (max-width: 480px) {
+  .as-tab-btn { font-size: 12px; padding: 7px 11px; }
+  .as-danger-body { flex-direction: column; align-items: flex-start; }
+}
